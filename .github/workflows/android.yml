@@ -38,5 +38,5 @@ jobs:
         with:
           name: Social-Tube-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          app/build/
-          outputs/apk/debug/app-debug.apk
+          
+          
